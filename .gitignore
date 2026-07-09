@@ -13,3 +13,6 @@ data/
 *.log
 logs/
 **/logs/
+
+# macOS
+.DS_Store
