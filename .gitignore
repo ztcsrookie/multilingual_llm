@@ -1,0 +1,15 @@
+# Ignore all docs content
+docs/
+
+# Ignore all data content
+data/
+
+# Ignore all env files
+.env
+*.env
+.env.*
+
+# Ignore all log files anywhere
+*.log
+logs/
+**/logs/
